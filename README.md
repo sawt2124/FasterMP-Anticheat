@@ -1,7 +1,7 @@
-# FasterMP Anticheat
+# FasterMP Anticheat (Beta, not final.)
 
 A server-authoritative AC resource for FasterMP (build 215+)
-Current Detections:
+- Current Detections:
 - Teleporting
 - Speed (On-foot and Vehicle)
 -Fly/Noclip
