@@ -2,14 +2,14 @@
 
 A server-authoritative AC resource for FasterMP (build 215+)
 Current Detections:
-Teleporting
-Speed (On-foot and Vehicle)
-Fly/Noclip
-godmode (checks for health decrease rather than the original FasterMP detection which is easily bypassable)
-one shot kills
-Weapon Spoofing
-Infinite Ammo
-+ More (check line 34)
+- Teleporting
+- Speed (On-foot and Vehicle)
+-Fly/Noclip
+- godmode (checks for health decrease rather than the original FasterMP detection which is easily bypassable)
+- one shot kills
+- Weapon Spoofing
+- Infinite Ammo
+- + More (check line 34)
 
 Built and tested against Kerosene and VISE (modified to run on FasterMP), 
 this ac catches multiple exploits on the server-side and punishes them with a modifiable 
